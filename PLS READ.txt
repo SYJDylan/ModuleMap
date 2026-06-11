@@ -1,0 +1,26 @@
+Admin Authorisation Key for Registration:
+MM_ADMIN 
+
+
+User Login Credentials:
+
+Email: janedoe@gmail.com
+p/w: 111111
+
+Email: johndoe@gmail.com
+p/w: 123456
+
+Email: x@gmail.com
+p/w: 111111
+
+Email: qqq@gmail.com
+p/w: 111111
+
+Email: jack@gmail.com
+p/w: 123456
+
+
+Admin Login Credentials:
+
+Admin name: alan
+p/w: 123456
